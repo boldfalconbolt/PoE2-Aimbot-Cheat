@@ -1,4 +1,4 @@
-# PoE2 Aimbot Cheat
+# Path of Exile 2 Aimbot Cheat
 
 Download: soon
 
@@ -19,7 +19,7 @@ The cursor follows the chosen target while the attack key is held, smoothing kee
 
 ## Install
 
-Admin loader, PoE2, INSERT, bind the key.
+Admin loader, Path of Exile 2, INSERT, bind the key.
 
 ## Notes
 
